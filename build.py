@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SRC, DIST = ROOT / 'src', Path(os.environ.get('SP_DIST', ROOT / 'dist'))   # SP_DIST: otra carpeta de salida (pruebas)
 PROD = '--prod' in sys.argv
-SITE = 'https://spiralia.es/ia/' if PROD else 'https://spiralia-ia.vercel.app/'   # producción: carpeta en Nominalia; prototipo: Vercel
+SITE = 'https://training.spiralia.es/'   # producción: subdominio en plesk de spiralia.es
 BOOKINGS = '[BOOKINGS_URL]'                       # página de Microsoft Bookings (mejor una de equipo)
 MAIL = 'ana.iza@spiralia.es'                      # email de contacto de toda la página; cambiarlo aquí basta
 ANALYTICS = ''                                    # dominio en Plausible (sin cookies, UE); vacío = sin medición
