@@ -32,11 +32,13 @@ lang_label = {es = "Read in English", en = "Leer en español"}
 skip = {es = "Saltar al contenido", en = "Skip to content"}
 menu = {es = "Menú", en = "Menu"}
 close = {es = "Cerrar", en = "Close"}
+volver = {es = "Volver a", en = "Back to"}
+sp = {es = "https://spiralia.es/", en = "https://spiralia.es/en/"}
 
 [hero]
 kicker = {es = "Spiralia AI", en = "Spiralia AI"}
 h1a = {es = "Formación y", en = "AI training"}
-h1b = {es = "despliegue de IA para empresas", en = "and deployment for your company"}
+h1b = {es = "despliegue de\u00a0IA para empresas", en = "and deployment for your company"}
 sub = {es = "Formamos a cada persona con su propio trabajo y construimos con tus equipos los agentes que hacen el resto.", en = "We train every person on their own work and build, with your teams, the agents that do the rest."}
 cta1 = {es = "Reserva 30 minutos", en = "Book 30 minutes"}
 cta2 = {es = "Haz el diagnóstico", en = "Take the assessment"}
@@ -63,7 +65,7 @@ guion = {es = "Lo que cuenta el vídeo", en = "What the video says"}
 kicker = {es = "Lo que hacemos", en = "What we do"}
 h2a = {es = "Cinco productos,", en = "Five products,"}
 h2b = {es = "de la formación a los agentes.", en = "from training to agents."}
-lead = {es = "Cada uno quita un freno. Se contratan juntos o por separado.", en = "Each one removes a blocker. You can take them together or one at a time."}
+lead = {es = "Cada uno quita un freno.<br>Se contratan juntos o por separado.", en = "Each one removes a blocker.<br>You can take them together or one at a time."}
 ruta_k = {es = "El recorrido", en = "The path"}
 ruta_p = {es = "En orden: cada paso se apoya en el anterior.", en = "In order: each step builds on the one before."}
 base_k = {es = "La base", en = "The foundation"}
@@ -97,7 +99,8 @@ p5 = {es = "Las novedades de IA que importan, ya probadas con tus casos.", en = 
 p5_para = {es = "Comité, managers y champions", en = "Leadership team, managers and champions"}
 p5_dur = {es = "Cada mes", en = "Every month"}
 mapa_h = {es = "La escalera de la IA: dónde encaja cada uno", en = "The AI ladder: where each one fits"}
-mapa_dia = {es = "Rumbo te enseña la escalera entera en un día y decide por dónde empezar.", en = "Rumbo shows you the whole ladder in one day and decides where to start."}
+mapa_dia = {es = "¿No sabes por qué peldaño empezar? En una jornada, Rumbo te ayuda a decidirlo.", en = "Not sure which step to start on? In one day, Rumbo helps you decide."}
+mapa_cta = {es = "Cómo funciona Rumbo", en = "How Rumbo works"}
 mapa_base = {es = "Debajo de cada peldaño.", en = "Under every step."}
 
 # La escalera de la IA (de CCEP): los mismos cuatro peldaños en Lo que hacemos y en Después de la formación
@@ -151,7 +154,7 @@ src2 = {es = "McKinsey, «The state of AI in 2026» (agosto de 2026). Encuesta g
 [pr]
 kicker = {es = "Casos", en = "Cases"}
 h2a = {es = "Resultados en ING, Deloitte", en = "Results at ING, Deloitte"}
-h2b = {es = "y <span class=\"nw\">Coca-Cola</span> Europacific Partners.", en = "and\u00a0<span class=\"nw\">Coca-Cola</span> Europacific\u00a0Partners."}
+h2b = {es = "y <span class=\"nw\">Coca-Cola</span> Europacific Partners.", en = "and <span class=\"nw\">Coca-Cola</span> Europacific Partners."}
 ing_h = {es = "Misma herramienta, mismo grupo.", en = "Same tool, same group."}
 ing_p = {es = "Formamos a toda la organización de ING España, del comité de dirección a las oficinas y el contact center, por equipos y con los archivos de su día a día.", en = "We trained the whole of ING Spain, from the leadership team to the branches and the contact center, team by team and with their everyday files."}
 ing_m1 = {es = "del 66 % al 92 %", en = "from 66% to 92%"}
@@ -313,7 +316,6 @@ necesito = {es = "Quién lo patrocina, acceso a quienes llevan tus proyectos de 
 remate = {es = "<span>Tu equipo prueba.</span> <span>Nosotros ajustamos.</span> <span>Tú decides.</span>", en = "<span>Your team tests.</span> <span>We adjust.</span> <span>You decide.</span>"}
 ej_h = {es = "Y así queda, perfil a perfil", en = "And this is how it turns out, profile by profile"}
 cta = {es = "Reserva 30 minutos", en = "Book 30 minutes"}
-subject = {es = "Ejemplo de programa de formación a medida para mi empresa", en = "Sample tailored training program for my company"}
 
 # Ejemplos por perfil (dentro de la Formación a medida): la demo de antes y después
 [pers]
@@ -521,11 +523,15 @@ urg = {es = "Si la IA va a estar en el presupuesto de 2027, que llegue con un pl
 
 [ft]
 tag = {es = "Formación y despliegue de IA para empresas.", en = "AI training and deployment for companies."}
-ia = {es = "Spiralia AI", en = "Spiralia AI"}
-areas = {es = "Más de Spiralia", en = "More from Spiralia"}
+redes = {es = "Redes sociales", en = "Social media"}
+areas = {es = "Áreas de negocio", en = "Business areas"}
+dir = {es = "Dirección", en = "Address"}
 contact = {es = "Contacto", en = "Contact"}
-diag = {es = "Diagnóstico", en = "Assessment"}
-faq = {es = "Preguntas", en = "Questions"}
+empleo = {es = "Trabaja con nosotros", en = "Work with us"}
+empleo_p = {es = "Queremos conocerte…", en = "We’d love to meet you…"}
+empleo_a = {es = "¿Hablamos?", en = "Shall we talk?"}
+ods = {es = "Certificados como empresa sostenible con cero emisiones de CO2.", en = "Certified as a sustainable company with zero CO2 emissions."}
+ods_alt = {es = "Objetivos de Desarrollo Sostenible", en = "Sustainable Development Goals"}
 privacy = {es = "Política de privacidad", en = "Privacy policy"}
 nocookies = {es = "Esta página no usa cookies.", en = "This page uses no cookies."}
 marcas = {es = "Logos de clientes de Spiralia. Marcas registradas de sus titulares.", en = "Logos of Spiralia clients. Trademarks of their respective owners."}

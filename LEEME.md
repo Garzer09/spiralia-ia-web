@@ -15,6 +15,16 @@ Es una página larga, en español con versión en inglés, para la alta direcci�
 - **El A/B y la B de taste** quedan en el historial de git (commits `3dfba60` y `ff0b763`). Las URL antiguas `/b/` y `/en/b/` redirigen a la página (`vercel.json`, que genera `build.py`).
 - **Diagnóstico.** Además del nivel y sus dos pasos, señala el freno principal: la pregunta con la respuesta más baja (en un empate, la primera) y el producto que lo resuelve, con enlace a su sección (`id`, `p` y `f` de cada `[[data.diag.q]]`). La estimación del valor solo aparece si quien responde escribe personas y coste por hora: no hay cifras de partida (`def = [0, 0, 2]`; las 2 horas son el supuesto prudente que se puede cambiar). El freno va en el correo y en la medición (`freno` en el evento «Diagnóstico · resultado»).
 
+## Decisiones tomadas (14-dic-2026, revisión de Leticia)
+
+- **Volver a spiralia.es:** botón a la izquierda del logo. Por debajo de 1.240 px queda solo la flecha y, por debajo de 980 px, pasa al menú.
+- **Hover:** todos los botones pasan a lima con texto azul marino (`--lima`, `#D9FF00`), como en spiralia.es. Una sola regla en `site.css` para la página y otra en el CSS en línea de `/reserva/` (`build.py`). Corrige «Ver de nuevo», que se volvía blanco sobre blanco.
+- **Mayúsculas:** titular de portada, títulos de sección, nombres de producto y subtítulos de bloque. Se hace en CSS: en `content.toml` se escribe normal. Las frases de apoyo, las tarjetas y las preguntas siguen en minúscula.
+- **«Reserva 30 minutos»:** el mismo botón en todos los bloques y siempre a `/reserva/`. El de Formación a medida abría un email.
+- **Escalera:** la llamada a Rumbo es una pregunta con su respuesta y un botón («Cómo funciona Rumbo»).
+- **«Ejemplo ilustrativo»** (`.tag`) es una nota de texto, sin borde de botón.
+- **Pie:** el de spiralia.es (redes, áreas de negocio, dirección, contacto, empleo y banda de los ODS), con el idioma, las cookies y las marcas debajo. Sale la palabra «Spiralia» gigante, que no es el logo. La dirección y el teléfono están en la plantilla.
+
 ## Dónde se cambia cada cosa
 
 | Qué | Dónde |
@@ -79,7 +89,7 @@ Todo es mejora progresiva: sin JS, sin WebGL2, con «reducir movimiento» o con 
     - La etiqueta y el suelo (la base) entran solos al aparecer la escena.
     - En móvil o en pantallas bajas, la escena se reproduce sola al entrar.
   - El método queda fijo mientras el scroll avanza sus pasos (ScrollTrigger).
-  - La luz que sigue al cursor (solo en la marca del pie) y el progreso de lectura. Sin botones magnéticos ni teselas que se inclinan: con el lenguaje de noth.in, las superficies son planas.
+  - El progreso de lectura. Sin botones magnéticos ni teselas que se inclinan: con el lenguaje de noth.in, las superficies son planas.
   - Con la capa activa, `html` va con `scroll-behavior: auto`: con `smooth`, ScrollTrigger calcula mal las posiciones si recalcula con la página desplazada. En táctil, las anclas siguen siendo suaves solo mientras dura el salto.
   - Al girar la tableta, cambiar el tamaño de la ventana o imprimir, ScrollTrigger rehace las escenas. Antes se guarda la sección que se está leyendo y después se vuelve a ella. Al imprimir se mide antes de que el método abra sus seis pasos (`sp:imprime`, que lanza `engine.js`), y al acabar el método vuelve al paso que tenía. Al recargar (o volver atrás sin bfcache), el navegador restaura el scroll antes de que exista el espacio del método fijado: la sección y la fracción se guardan al salir (`sessionStorage`) y se recuperan con las escenas montadas.
 - **Librerías** en `src/js/vendor/`, servidas desde la propia web (sin CDN ni cookies): GSAP 3.14.2 con ScrollTrigger y SplitText (licencia estándar de GSAP, gratuita también para uso comercial) y Lenis 1.3.27 (MIT).

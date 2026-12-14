@@ -17,13 +17,6 @@
   const fin = () => root.classList.remove('intro');
   const enEscucha = (m, f) => m.addEventListener ? m.addEventListener('change', f) : m.addListener(f);
 
-  // Luz que sigue al cursor en la marca del pie (.luz)
-  if (fino) document.addEventListener('pointermove', e => {
-    const s = e.target.closest && e.target.closest('.luz'); if (!s) return;
-    const r = s.getBoundingClientRect();
-    s.style.setProperty('--mx', (e.clientX - r.left).toFixed(0) + 'px'); s.style.setProperty('--my', (e.clientY - r.top).toFixed(0) + 'px');
-  }, { passive: true });
-
   // El ancla de la URL: en la carga se salta a ella sin animación (un panel de «Para ti» lleva a su sección),
   // salvo que la persona ya se haya movido. Al recargar o volver atrás manda dónde estaba leyendo, no el ancla
   const tipo = ((performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {}).type;
@@ -374,10 +367,6 @@
         .from(m, { clipPath: 'inset(100% 0% 0% 0% round 4px)', duration: 1.3, ease: 'power3.inOut' }, 0)
         .from($('.vid-poster', m), { scale: 1.16, duration: 1.9, ease: SALE }, 0);
     });
-
-    // La marca del pie sube desde abajo al llegar al final
-    const marca = $('.foot-mark');
-    if (marca && !visto(marca)) gsap.from(marca, { yPercent: 70, duration: 1.6, ease: IO, scrollTrigger: { trigger: '.foot', start: 'top 75%', once: true } });
 
     // Frases que se encienden palabra a palabra al pasar
     $$('.lead-strong').forEach(p => {

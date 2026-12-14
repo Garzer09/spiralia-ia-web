@@ -248,6 +248,7 @@ h1{{font:300 clamp(2.4rem,7vw,4rem)/1.02 Butler,Georgia,serif;letter-spacing:-.0
 p{{margin:0 0 14px;color:#A9B1B8;text-wrap:pretty}}ul{{margin:0 0 28px;padding-left:1.1em;color:#A9B1B8}}
 .btn{{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:99px;background:#E0DFDA;color:#08263D;text-decoration:none;
   font:600 1.05rem/1 Akrobat,"Arial Narrow",sans-serif;letter-spacing:.02em;margin:8px 12px 8px 0}}
+@media (hover:hover) and (pointer:fine){{.btn:hover,button:hover{{background:#D9FF00;border-color:#D9FF00;color:#08263D}}}}
 .mail{{color:#E0DFDA}}button{{font:600 .9rem Akrobat,sans-serif;letter-spacing:.02em;color:#A9B1B8;background:none;border:1px solid rgba(224,223,218,.3);border-radius:99px;padding:.3rem .8rem;cursor:pointer}}
 .legal{{margin-top:28px;font-size:.82rem;line-height:1.55}}.legal a{{color:#E0DFDA}}
 a.volver{{display:inline-block;margin-top:28px;color:#A9B1B8;font:600 .95rem Akrobat,sans-serif;letter-spacing:.02em}}

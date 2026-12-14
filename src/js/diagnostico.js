@@ -109,7 +109,7 @@
       ${V ? `<div class="dg-roi">${cifras.map(([t, v], j) => `<div class="${['', '', 'fuga', 'semana'][j]}"><span>${esc(t)}</span><b>${esc(eur(v))}</b></div>`).join('')}</div>
       <p class="dg-note dg-supuestos">${esc(R.nota)}</p>` : ''}
       <h3>${esc(L.steps)}</h3><ul class="dg-steps">${window.SPDiag.pasos(N, a).map(s => `<li>${esc(s)}</li>`).join('')}</ul>
-      <div class="dg-acts"><a class="btn btn-cta" href="${esc(reserva)}">${esc(L.book)}</a><a class="btn btn-ghost" href="${mail}">${esc(L.send)}</a>
+      <div class="dg-acts"><a class="btn btn-cta btn-lg" href="${esc(reserva)}">${esc(L.book)}</a><a class="btn btn-ghost btn-lg" href="${mail}">${esc(L.send)}</a>
       <button type="button" class="btn btn-ghost dg-print">${esc(L.print)}</button><button type="button" class="btn btn-ghost dg-again">${esc(L.again)}</button></div>
       ${V ? '' : `<p class="dg-note">${esc(L.note)}</p>`}</div>`);
     $('.dg-print', box).addEventListener('click', () => {
